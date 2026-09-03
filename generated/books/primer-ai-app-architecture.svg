@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI Application Architecture cover</title><desc id="desc">A layered application system in blue, green, and gilt.</desc>
+  <rect width="600" height="900" fill="#f3ecd9"/><rect width="600" height="116" fill="#173c35"/><rect y="784" width="600" height="116" fill="#173c35"/><rect x="38" y="38" width="524" height="824" fill="none" stroke="#b18a3e" stroke-width="3"/>
+  <g transform="translate(120 322)" stroke-width="4"><path d="M180 0 350 82 180 164 10 82Z" fill="#f8f3e7" stroke="#1f56b5"/><path d="m10 82 170 82 170-82v74l-170 82L10 156Z" fill="#dce5f5" stroke="#173c35"/><path d="m48 226 132 64 132-64v80l-132 64-132-64Z" fill="#173c35" stroke="#b18a3e"/><g stroke="#1f56b5" fill="none"><path d="M180 164v126M96 122v126M264 122v126"/></g><g fill="#1f56b5" stroke="none"><circle cx="180" cy="164" r="10"/><circle cx="96" cy="122" r="10"/><circle cx="264" cy="122" r="10"/></g></g>
+  <g fill="#173c35" text-anchor="middle" font-family="Georgia,serif"><text x="300" y="180" font-size="23" letter-spacing="5">PUBLIC PRIMER</text><text x="300" y="224" font-size="38">AI Application</text><text x="300" y="268" font-size="38">Architecture</text><text x="300" y="838" font-size="22" letter-spacing="3">ÖZGÜR GÜLER · 02</text></g>
+</svg>

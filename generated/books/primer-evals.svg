@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Evals Primer cover</title><desc id="desc">An evaluation matrix and calibration curve in green and gilt.</desc>
+  <rect width="600" height="900" fill="#f3ecd9"/><rect width="600" height="116" fill="#143c32"/><rect y="784" width="600" height="116" fill="#143c32"/>
+  <g fill="none" stroke="#b18a3e" stroke-width="3"><rect x="38" y="38" width="524" height="824"/><path d="M110 280h380M110 650h380"/></g>
+  <g transform="translate(126 330)"><g fill="#143c32"><circle cx="25" cy="25" r="12"/><circle cx="95" cy="25" r="12"/><circle cx="165" cy="25" r="12"/><circle cx="235" cy="25" r="12"/><circle cx="305" cy="25" r="12"/><circle cx="25" cy="95" r="12"/><circle cx="95" cy="95" r="12"/><circle cx="165" cy="95" r="12"/><circle cx="235" cy="95" r="12"/><circle cx="305" cy="95" r="12"/></g><g fill="none" stroke="#2e7a57" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="m67 164 25 25 51-61"/><path d="m207 164 25 25 51-61"/></g><path d="M18 265C90 236 150 254 205 214s103-42 132-71" fill="none" stroke="#b18a3e" stroke-width="8"/></g>
+  <g fill="#143c32" text-anchor="middle" font-family="Georgia,serif"><text x="300" y="180" font-size="23" letter-spacing="5">PUBLIC PRIMER</text><text x="300" y="228" font-size="44">Evals Primer</text><text x="300" y="838" font-size="22" letter-spacing="3">ÖZGÜR GÜLER · 01</text></g>
+</svg>
